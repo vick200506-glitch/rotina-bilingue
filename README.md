@@ -33,3 +33,11 @@ Basta abrir o arquivo `index.html` no navegador. Não precisa instalar nada.
 3. Selecione a branch `main` e a pasta `/ (root)` e salve.
 
 Em alguns minutos o site fica disponível em `https://vick200506-glitch.github.io/rotina-bilingue/`.
+
+
+## Publicação (Cloudflare)
+
+- Os arquivos do site ficam na pasta `public/`.
+- O `wrangler.jsonc` diz ao Cloudflare para publicar essa pasta.
+- Cada envio para a branch `main` publica o site automaticamente.
+- Trabalhe na branch `dev` e leve para a `main` quando estiver pronto.
