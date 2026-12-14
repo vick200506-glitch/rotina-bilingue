@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Variáveis e segredos (nunca subir)
+.env
+.env.*
+
+# Dependências e builds
+node_modules/
+dist/
+.vercel/
+.wrangler/
